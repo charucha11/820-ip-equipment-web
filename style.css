@@ -105,3 +105,8 @@ flex-direction: column;
 gap: 8px;
 }
 }
+/* ---------- W02-P4: สรุปจํา นวน ---------- */
+.summary {
+color: #555;
+font-weight: bold;
+}
