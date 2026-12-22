@@ -3,7 +3,7 @@ const equipments = [
 { id: 1, name: "กล้อง Canon EOS R50", category: "กล้อง", status:
 "available" },
 { id: 2, name: "ขาตั้งกล้อง", category: "กล้อง", status: "borrowed" },
-{ id: 3, name: "โปรเจกเตอร์ Epson", category: "นํา เสนอ", status:
+{ id: 3, name: "โปรเจกเตอร์ Epson", category: "นําเสนอ", status:
 "available" },
 { id: 4, name: "ไมโครโฟนไร้สาย", category: "เสียง", status: "available" },
 { id: 5, name: "Arduino Uno Kit", category: "อิเล็กทรอนิกส์", status:
@@ -42,6 +42,27 @@ function render(list) {
 
     grid.replaceChildren(...cards);
 }
+
+// ---------- P3: ระบบค้นหา ----------
+const searchInput = document.querySelector("#search");
+
+function searchEquipment() {
+    
+
+    const keyword = searchInput.value.toLowerCase();
+
+    const filtered = equipments.filter(item => {
+
+        return item.name.toLowerCase().includes(keyword) ||
+               item.category.toLowerCase().includes(keyword);
+
+    });
+
+    render(filtered);
+}
+
 // ---------- เริ่มทำงาน ----------
 
 render(equipments);
+
+searchInput.addEventListener("input", searchEquipment);
