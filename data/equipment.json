@@ -11,7 +11,7 @@
 "status": "borrowed" },
 { "id": 6, "name": "โน้ตบุ๊ก", "category": "คอมพิวเตอร์", "status":
 "available" },
-{ "id": 7, "name": "ลําโพงบลูทูธ", "category": "เสียง", "status":
+{ "id": 7, "name": "ลํา โพงบลูทูธ", "category": "เสียง", "status":
 "available" },
 { "id": 8, "name": "Raspberry Pi 5", "category": "อิเล็กทรอนิกส์",
 "status": "available" }
